@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "toyota",
+    "name": "Toyota"
+  },
+  {
+    "slug": "bmw",
+    "name": "BMW"
+  },
+  {
+    "slug": "audi",
+    "name": "Audi"
+  },
+  {
+    "slug": "volkswagen",
+    "name": "Volkswagen"
+  },
+  {
+    "slug": "porsche",
+    "name": "Porsche"
+  },
+  {
+    "slug": "ford",
+    "name": "Ford"
+  },
+  {
+    "slug": "honda",
+    "name": "Honda"
+  },
+  {
+    "slug": "hyundai",
+    "name": "Hyundai"
+  },
+  {
+    "slug": "kia",
+    "name": "Kia"
+  },
+  {
+    "slug": "nissan",
+    "name": "Nissan"
+  },
+  {
+    "slug": "mazda",
+    "name": "Mazda"
+  },
+  {
+    "slug": "tesla",
+    "name": "Tesla"
+  },
+  {
+    "slug": "ferrari",
+    "name": "Ferrari"
+  },
+  {
+    "slug": "lamborghini",
+    "name": "Lamborghini"
+  },
+  {
+    "slug": "bentley",
+    "name": "Bentley"
+  },
+  {
+    "slug": "rollsroyce",
+    "name": "Rolls-Royce"
+  },
+  {
+    "slug": "volvo",
+    "name": "Volvo"
+  },
+  {
+    "slug": "peugeot",
+    "name": "Peugeot"
+  },
+  {
+    "slug": "mitsubishi",
+    "name": "Mitsubishi"
+  },
+  {
+    "slug": "subaru",
+    "name": "Subaru"
+  },
+  {
+    "slug": "jeep",
+    "name": "Jeep"
+  },
+  {
+    "slug": "chevrolet",
+    "name": "Chevrolet"
+  },
+  {
+    "slug": "suzuki",
+    "name": "Suzuki"
+  },
+  {
+    "slug": "maserati",
+    "name": "Maserati"
+  },
+  {
+    "slug": "astonmartin",
+    "name": "Aston Martin"
+  },
+  {
+    "slug": "mclaren",
+    "name": "McLaren"
+  }
+]
