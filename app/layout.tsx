@@ -1,6 +1,7 @@
 ﻿import type { Metadata, Viewport } from "next";
 import { Bebas_Neue, Inter } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
+import AIChatWidget from "@/components/ai/AIChatWidget";
 import "./globals.css";
 
 const bebas = Bebas_Neue({ weight: "400", subsets: ["latin"], variable: "--font-bebas" });
@@ -48,7 +49,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <Navbar />
         {children}
+        <AIChatWidget />
       </body>
     </html>
   );
 }
+
