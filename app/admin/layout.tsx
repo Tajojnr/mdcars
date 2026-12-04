@@ -1,6 +1,6 @@
 ﻿import Sidebar from "@/components/dashboard/Sidebar";
 
-export const metadata = { title: "Admin | MD CARS" };
+export const metadata = { title: "Admin" };
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -15,3 +15,4 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     </div>
   );
 }
+

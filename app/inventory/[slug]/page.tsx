@@ -13,11 +13,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const v = getVehicleBySlug(slug);
-  if (!v) return { title: "Vehicle not found | MD CARS" };
+  if (!v) return { title: "Vehicle not found" };
   return {
-    title: `${v.title} | MD CARS`,
+    title: v.title,
     description: v.description.slice(0, 155),
-    openGraph: { images: v.images[0] ? [v.images[0].url] : [] },
+    
   };
 }
 
@@ -144,3 +144,4 @@ export default async function VehiclePage({ params }: { params: Promise<{ slug: 
     </main>
   );
 }
+

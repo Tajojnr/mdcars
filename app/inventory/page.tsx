@@ -2,7 +2,7 @@
 import InventoryBrowser from "@/components/vehicles/InventoryBrowser";
 import { getPublishedVehicles } from "@/lib/data/vehicles";
 
-export const metadata = { title: "Inventory | MD CARS" };
+export const metadata = { title: "Inventory" };
 
 function Skeleton() {
   return (
@@ -31,3 +31,4 @@ export default function InventoryPage() {
     </main>
   );
 }
+
