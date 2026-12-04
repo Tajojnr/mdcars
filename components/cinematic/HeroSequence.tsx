@@ -28,8 +28,9 @@ export default function HeroSequence() {
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = window.innerWidth * dpr;
-      canvas.height = window.innerHeight * dpr;
+      if (Math.round(canvas.clientWidth * dpr) === canvas.width && Math.round(canvas.clientHeight * dpr) === canvas.height) return;
+      canvas.width = Math.round(canvas.clientWidth * dpr);
+      canvas.height = Math.round(canvas.clientHeight * dpr);
       draw(frameIndex.current);
     };
 
@@ -114,7 +115,7 @@ export default function HeroSequence() {
     <>
       <SpeedometerLoader progress={loadProgress} done={ready} />
       <section ref={sectionRef} className="relative h-[450vh]">
-        <div className="sticky top-0 h-screen w-full overflow-hidden bg-obsidian">
+        <div className="sticky top-0 h-svh w-full overflow-hidden bg-obsidian">
           <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />
           <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/60" />
           <div
@@ -140,3 +141,4 @@ export default function HeroSequence() {
     </>
   );
 }
+
